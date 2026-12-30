@@ -1,0 +1,12 @@
+{
+  "messages_total": 17,
+  "messages_by_status": {
+    "READY": 5,
+    "REVIEW": 10,
+    "IGNORE": 1,
+    "DUPLICATE": 1
+  },
+  "ready_orders": 5,
+  "ready_lines": 8,
+  "ready_value_usd": "521.00"
+}

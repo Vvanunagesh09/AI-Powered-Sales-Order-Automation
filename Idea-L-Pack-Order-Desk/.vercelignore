@@ -1,0 +1,7 @@
+api_key.txt
+groq-key.txt
+.env*
+.venv/
+.order-desk/
+*.db*
+__pycache__/

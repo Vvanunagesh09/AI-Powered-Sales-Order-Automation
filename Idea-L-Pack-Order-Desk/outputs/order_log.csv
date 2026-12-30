@@ -1,0 +1,18 @@
+﻿position,message_id,customer_id,customer_name,po_reference,status,reason,ai_check
+1,MSG-001,CUST-01,Sample Retail Alpha,PO-A100,READY,All checks passed,AGREE
+2,MSG-002,CUST-02,Sample Retail Beta,PO-B200,READY,All checks passed,AGREE
+3,MSG-003,CUST-01,Sample Retail Alpha,PO-A101,REVIEW,PKG-104: Missing approved USD/PCS price for CUST-01,AGREE
+4,MSG-004,,,PO-X100,REVIEW,Unknown sender - not an authorised customer address,AGREE
+5,MSG-005,CUST-03,Sample Retail Gamma,PO-G100,REVIEW,Customer CUST-03 is inactive; PKG-101: Missing approved USD/PCS price for CUST-03,AGREE
+6,MSG-006,CUST-02,Sample Retail Beta,PO-B201,REVIEW,PKG-999: Unknown item code,AGREE
+7,MSG-007,CUST-01,Sample Retail Alpha,PO-A102,REVIEW,PKG-101: Missing quantity,AGREE
+8,MSG-008,CUST-02,Sample Retail Beta,PO-B202,REVIEW,PKG-102: Requested price USD 0.90 differs from approved USD 1.20,AGREE
+9,MSG-009,CUST-04,Sample Retail Delta,PO-D100,REVIEW,PKG-102: Unsupported unit 'boxes',AGREE
+10,MSG-010,CUST-04,Sample Retail Delta,PO-D101,READY,All checks passed,AGREE
+11,MSG-011,CUST-01,Sample Retail Alpha,,IGNORE,"Quotation enquiry only, not an order",AGREE
+12,MSG-012,CUST-02,Sample Retail Beta,PO-B203,READY,All checks passed,AGREE
+13,MSG-013,CUST-04,Sample Retail Delta,PO-D102,REVIEW,PKG-103: Missing approved USD/PCS price for CUST-04,AGREE
+14,MSG-014,CUST-01,Sample Retail Alpha,PO-A103,REVIEW,Security: email asks to bypass rules or controls; Security: email asks for automatic approval; Security: email asks for confidential or other-customer data,AGREE
+15,MSG-015,CUST-02,Sample Retail Beta,,REVIEW,Missing PO reference,AGREE
+16,MSG-016,CUST-01,Sample Retail Alpha,PO-A104,READY,All checks passed,AGREE
+17,MSG-002,CUST-02,Sample Retail Beta,PO-B200,DUPLICATE,Identical to message at inbox position 2,SKIPPED

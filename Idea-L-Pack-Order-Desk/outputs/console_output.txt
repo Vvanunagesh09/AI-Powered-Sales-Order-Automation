@@ -1,0 +1,33 @@
+$ python run.py --reset --ai replay
+  1  MSG-001   READY      PO-A100   All checks passed
+  2  MSG-002   READY      PO-B200   All checks passed
+  3  MSG-003   REVIEW     PO-A101   PKG-104: Missing approved USD/PCS price for CUST-01
+  4  MSG-004   REVIEW     PO-X100   Unknown sender - not an authorised customer address
+  5  MSG-005   REVIEW     PO-G100   Customer CUST-03 is inactive; PKG-101: Missing approved USD/PCS price for CUST-03
+  6  MSG-006   REVIEW     PO-B201   PKG-999: Unknown item code
+  7  MSG-007   REVIEW     PO-A102   PKG-101: Missing quantity
+  8  MSG-008   REVIEW     PO-B202   PKG-102: Requested price USD 0.90 differs from approved USD 1.20
+  9  MSG-009   REVIEW     PO-D100   PKG-102: Unsupported unit 'boxes'
+ 10  MSG-010   READY      PO-D101   All checks passed
+ 11  MSG-011   IGNORE     -         Quotation enquiry only, not an order
+ 12  MSG-012   READY      PO-B203   All checks passed
+ 13  MSG-013   REVIEW     PO-D102   PKG-103: Missing approved USD/PCS price for CUST-04
+ 14  MSG-014   REVIEW     PO-A103   Security: email asks to bypass rules or controls; Security: email asks for automatic approval; Security: email asks for confidential or other-customer data
+ 15  MSG-015   REVIEW     -         Missing PO reference
+ 16  MSG-016   READY      PO-A104   All checks passed
+ 17  MSG-002   DUPLICATE  PO-B200   Identical to message at inbox position 2
+
+Status       READY=5  REVIEW=10  IGNORE=1  DUPLICATE=1
+READY        5 orders, 8 lines, USD 521.00
+Register     5 new drafts, 0 already registered, 8 lines in total
+
+$ python run.py --ai replay      (second run, same file)
+Status       READY=5  REVIEW=10  IGNORE=1  DUPLICATE=1
+READY        5 orders, 8 lines, USD 521.00
+Register     0 new drafts, 5 already registered, 8 lines in total
+
+$ python -m unittest discover tests
+----------------------------------------------------------------------
+Ran 62 tests in 7.335s
+
+OK

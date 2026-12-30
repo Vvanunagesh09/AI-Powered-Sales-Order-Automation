@@ -1,0 +1,23 @@
+# Local credentials and runtime state
+api_key.txt
+groq-key.txt
+.env*
+*.pem
+*.key
+.vercel/
+.order-desk/
+*.db*
+*.sqlite*
+*.log
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

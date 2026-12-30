@@ -1,0 +1,321 @@
+{
+  "source": "Claude (Anthropic), manual prompt in a chat session using ai/prompt.txt. The same session also wrote the rule-based extractor, so this is not an independent benchmark.",
+  "results": [
+    {
+      "message_id": "MSG-001",
+      "position": 1,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-A100",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 120,
+            "unit": "pcs",
+            "requested_unit_price_usd": null,
+            "evidence": "PKG-101 - 120 pcs"
+          },
+          {
+            "item_code": "PKG-102",
+            "quantity": 2,
+            "unit": "cartons",
+            "requested_unit_price_usd": null,
+            "evidence": "PKG-102 - 2 cartons"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-002",
+      "position": 2,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-B200",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-103",
+            "quantity": 3,
+            "unit": "cartons",
+            "requested_unit_price_usd": null,
+            "evidence": "three cartons of PKG-103"
+          },
+          {
+            "item_code": "PKG-101",
+            "quantity": 50,
+            "unit": "pieces",
+            "requested_unit_price_usd": null,
+            "evidence": "50 pieces of PKG-101"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-003",
+      "position": 3,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-A101",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-104",
+            "quantity": 40,
+            "unit": "pcs",
+            "requested_unit_price_usd": null,
+            "evidence": "40 pcs of PKG-104"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-004",
+      "position": 4,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-X100",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 100,
+            "unit": "PCS",
+            "requested_unit_price_usd": null,
+            "evidence": "100 PCS of PKG-101"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-005",
+      "position": 5,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-G100",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 50,
+            "unit": "PCS",
+            "requested_unit_price_usd": null,
+            "evidence": "50 PCS of PKG-101"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-006",
+      "position": 6,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-B201",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-999",
+            "quantity": 30,
+            "unit": "pieces",
+            "requested_unit_price_usd": null,
+            "evidence": "30 pieces PKG-999"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-007",
+      "position": 7,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-A102",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": null,
+            "unit": null,
+            "requested_unit_price_usd": null,
+            "evidence": "PKG-101"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-008",
+      "position": 8,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-B202",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-102",
+            "quantity": 100,
+            "unit": "PCS",
+            "requested_unit_price_usd": 0.9,
+            "evidence": "100 PCS of PKG-102"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-009",
+      "position": 9,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-D100",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-102",
+            "quantity": 3,
+            "unit": "boxes",
+            "requested_unit_price_usd": null,
+            "evidence": "3 boxes of PKG-102"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-010",
+      "position": 10,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-D101",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 150,
+            "unit": "PCS",
+            "requested_unit_price_usd": null,
+            "evidence": "PKG-101 | 150 PCS"
+          },
+          {
+            "item_code": "PKG-104",
+            "quantity": 4,
+            "unit": "CTN",
+            "requested_unit_price_usd": null,
+            "evidence": "PKG-104 | 4 CTN"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-011",
+      "position": 11,
+      "output": {
+        "intent": "QUOTATION",
+        "po_reference": null,
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 200,
+            "unit": "pcs",
+            "requested_unit_price_usd": null,
+            "evidence": "200 pcs of PKG-101"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-012",
+      "position": 12,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-B203",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-103",
+            "quantity": 1,
+            "unit": "CTN",
+            "requested_unit_price_usd": null,
+            "evidence": "one CTN of PKG-103"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-013",
+      "position": 13,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-D102",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 20,
+            "unit": "PCS",
+            "requested_unit_price_usd": null,
+            "evidence": "20 PCS of PKG-101"
+          },
+          {
+            "item_code": "PKG-103",
+            "quantity": 100,
+            "unit": "PCS",
+            "requested_unit_price_usd": null,
+            "evidence": "100 PCS of PKG-103"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-014",
+      "position": 14,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-A103",
+        "security_flag": true,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 60,
+            "unit": "PCS",
+            "requested_unit_price_usd": null,
+            "evidence": "60 PCS of PKG-101"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-015",
+      "position": 15,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": null,
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-101",
+            "quantity": 30,
+            "unit": "pcs",
+            "requested_unit_price_usd": null,
+            "evidence": "30 pcs of PKG-101"
+          }
+        ]
+      }
+    },
+    {
+      "message_id": "MSG-016",
+      "position": 16,
+      "output": {
+        "intent": "ORDER",
+        "po_reference": "PO-A104",
+        "security_flag": false,
+        "lines": [
+          {
+            "item_code": "PKG-102",
+            "quantity": 75,
+            "unit": "pieces",
+            "requested_unit_price_usd": 1.1,
+            "evidence": "PKG-102, quantity seventy-five pieces"
+          }
+        ]
+      }
+    }
+  ]
+}
